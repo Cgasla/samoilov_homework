@@ -1,13 +1,11 @@
 #include <iostream>
-#include "animal.h"
+#include "Dot.h"
+using namespace std;
 
 int main() {
-    std::cout << "You hear "; cat::make_sound();
-    std::cout << "That is a "; cat::print_animal();
+    Dot a(10,20);
+    Dot b(0, 5);
+    a.print();
+    b.print();
 
-    std::cout << "You hear "; dog::make_sound();
-    std::cout << "That is a "; dog::print_animal();
-
-    std::cout << "You hear "; cow::make_sound();
-    std::cout << "That is a "; cow::print_animal();
 }

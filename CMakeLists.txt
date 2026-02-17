@@ -5,7 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(untitled
         main.cpp
-        animal_cat.cpp
-        animal_dog.cpp
-        animal_cow.cpp
+        dot.cpp
+        dot.h
 )
