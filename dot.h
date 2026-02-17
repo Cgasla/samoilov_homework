@@ -1,9 +1,15 @@
-#pragma once
+#ifndef POINT_H
+#define POINT_H
 
-class Dot {
+#include <iostream>
+#include <cmath>
+
+struct Dot {
     public:
-        double x;
-        double y;
-        Dot(double x, double y);
-        void print();
+        double x, y;
+        void read();
+        void print()const;
+        double distanceTo(const Dot& other) const;
 };
+double triangleArea(const Dot& a, const Dot& b, const Dot& c);
+#endif
