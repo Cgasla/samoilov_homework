@@ -1,25 +1,26 @@
-#include <iostream>
 #include "Dot.h"
+#include <iostream>
 using namespace std;
 
 int main() {
     Dot p1, p2, p3;
 
-    cout<<"Enter the coordinates of point p1"<<endl; p1.read();
-    cout<<"Enter the coordinates of point p2"<<endl; p2.read();
-    cout<<"Enter the coordinates of point p3"<<endl; p3.read();
+    p1.setX(10);
+    p1.setY(5);
+    p1.setZ(3);
 
-    cout<<"Entered points"<<endl;
-    p1.print(); cout << endl;
-    p2.print(); cout << endl;
-    p3.print(); cout << endl;
+    p2.setX(12);
+    p2.setY(8);
+    p2.setZ(4);
 
-    cout<<"The distance between first and second: "<<p1.distanceTo(p2)<<endl;
-    cout<<"The distance between second and third: "<<p3.distanceTo(p2)<<endl;
-    cout<<"The distance between first and third: "<<p1.distanceTo(p3)<<endl;
+    p3.setX(7);
+    p3.setY(2);
+    p3.setZ(9);
 
-    cout<<endl<<"The square of triangle: "<<triangleArea(p1,p2,p3)<<endl;
+    cout << "Points:" << endl;
+    p1.print();
+    p2.print();
+    p3.print();
 
     return 0;
-
 }

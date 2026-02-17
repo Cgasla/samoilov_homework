@@ -1,15 +1,19 @@
-#ifndef POINT_H
-#define POINT_H
+#ifndef DOT_H
+#define DOT_H
 
 #include <iostream>
-#include <cmath>
+using namespace std;
 
 struct Dot {
-    public:
-        double x, y;
-        void read();
-        void print()const;
-        double distanceTo(const Dot& other) const;
+private:
+    double x, y, z;
+
+public:
+    void setX(double ValueX);
+    void setY(double ValueY);
+    void setZ(double ValueZ);
+
+    void print() const;
 };
-double triangleArea(const Dot& a, const Dot& b, const Dot& c);
+
 #endif
